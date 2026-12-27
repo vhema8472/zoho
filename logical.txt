@@ -1,0 +1,6 @@
+No.	             Question	                                                                          Answer
+1	Find the next number: 2, 4, 6, 8, __	                                                10
+2	Find the next number: 5, 10, 20, 40, __	                                                80
+3	If A = 1, B = 2, C = 3, what is the value of CAT?	                                    24
+4	Ravi is taller than Kumar. Kumar is taller than Arun. Who is the shortest?	            Arun
+5	Find the odd one out: Apple, Mango, Carrot, Banana	                                    Carrot

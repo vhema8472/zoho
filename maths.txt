@@ -1,0 +1,23 @@
+Part 2: Mathematical Problems
+1	25 + 35 × 2 = 95
+2	Find 20% of 500	=100
+3	Find the square of 12	=144
+4	Find the average of 10, 20, 30, 40	= 25
+5	A student has 80 marks out of 100. Find the percentage.	= 80%
+
+
+Section A – Arithmetic and Number Operations
+No.	          Problem	                               Answer
+1	\(125 \times 16 \div 8 + 45\)	                   295
+2	Find the square root of 2025.	                   45
+3	Find the LCM of 18, 24 and 36.	                   72
+4	Find the HCF of 84 and 126.	                       42
+5	Calculate \(\frac{3}{4}+\frac{5}{8}\).	           11/8
+
+Section B – Percentage, Ratio and Average
+No.	Problem	                                                                                        Answer
+6	A laptop costs ₹40,000. Its price increases by 15%. Find the new price.	                        ₹46,000
+7	Divide ₹1,200 in the ratio 3:5.	                                                                ₹450, ₹750
+8	The average of five numbers is 28. Four numbers are 20, 25, 30 and 35. Find the fifth number.	30
+9	A student scores 432 out of 480. Calculate the percentage.	                                     90%
+10	A product costs ₹800 after a 20% discount. Find its original price.	                             ₹1,000
